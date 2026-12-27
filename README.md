@@ -1,13 +1,29 @@
-# perfume-sales-analysis
-Perfume Sales Data Analysis &amp; Business Insights
-**PROJECT PORTFOLIO**
+# Perfume Sales Data Analysis – Microsoft Excel
 
-**Perfume Sales Data Analysis | Microsoft Excel**
+## Project Overview
+This portfolio project demonstrates my Microsoft Excel skills through a simulated perfume company sales dataset.
 
-- Worked with a dummy perfume sales dataset to demonstrate business data analysis skills.
-- Organized and analyzed sales data using Microsoft Excel.
-- Developed an interactive sales dashboard and visual reports (if applicable).
-- Demonstrated skills in data cleaning, sales reporting, and business insights.
+The project is designed to showcase my ability to organize sales data, analyze business performance, and present information in a structured format.
+
+## Project Objectives
+- Analyze perfume sales data
+- Understand sales and revenue performance
+- Practice Excel data analysis and reporting
+- Demonstrate business analytics skills
+
+## Tools Used
+- Microsoft Excel
+- Data Analysis
+- Sales Reporting
+
+## Dataset
+This is a dummy dataset created for portfolio and learning purposes. It does not represent actual company sales.
+
+## Download Excel Dataset
+[Click here to view or download the Excel dataset from Google Drive](YOUR_GOOGLE_DRIVE_LINK)
+
+## Portfolio Purpose
+Created to demonstrate practical Excel and business data analysis skills for professional opportunities in FMCG, sales, and business operations.
 
 ## Perfume Sales Dataset
 
