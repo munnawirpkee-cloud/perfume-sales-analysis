@@ -9,4 +9,8 @@ Perfume Sales Data Analysis &amp; Business Insights
 - Developed an interactive sales dashboard and visual reports (if applicable).
 - Demonstrated skills in data cleaning, sales reporting, and business insights.
 
-**Project Portfolio:** https://github.com/yourusername/perfume-sales-data-analysis
+**Project Portfolio:## Perfume Sales Dataset
+
+This is a dummy perfume company sales dataset created for Excel data analysis and portfolio demonstration.
+
+[View or Download Excel Dataset](https://drive.google.com/your-file-link)
